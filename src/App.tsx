@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { AudioLines, AudioWaveform, ArrowRight, Check, ChevronDown, CircleHelp, Clock3, CloudUpload, FileAudio, FileMusic, Guitar, Headphones, Music2, Piano, Play, Plus, Search, Settings2, ShieldCheck, Sparkles, Upload, WandSparkles, X } from 'lucide-react'
+import { AudioLines, AudioWaveform, ArrowRight, Check, ChevronDown, CircleHelp, CloudUpload, FileMusic, Music2, Plus, Search, Settings2, ShieldCheck, Sparkles, WandSparkles, X } from 'lucide-react'
 
 type InstrumentGroup = { title: string; items: string[] }
 const groups: InstrumentGroup[] = [
